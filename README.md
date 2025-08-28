@@ -1,8 +1,6 @@
 <h1 align="center">Hi 👋, I'm Vyshali</h1>
 <h3 align="center">Computer Science & Design graduate passionate about AI/ML and Cloud Computing</h3>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=vyshusym&theme=radical" alt="vyshusym" /></a> </p>
-
 📫 How to reach me https://www.linkedin.com/in/vyshali-m-322675260/
 
 <h3 align="left">Connect with me:</h3>
